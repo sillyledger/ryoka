@@ -11,15 +11,6 @@ const STATUS_STYLES = {
 export default function Holdings() {
   const holdings = [
     {
-      name: 'Sorano',
-      domain: 'sorano.space',
-      description: 'Roadmap, changelog, and community votes for your product. Share what you are building, let users vote on what is next, publish a changelog when you ship.',
-      stage: 'Shipping',
-      status: 'live',
-      href: 'https://sorano.space',
-      updatedAt: '2026-06-20',
-    },
-    {
       name: 'TWO Docs',
       domain: 'two.so',
       description: 'The doc app built for iPad and Mac. Beautiful, focused writing for creatives and solo operators.',

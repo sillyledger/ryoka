@@ -19,14 +19,6 @@ export default function Home() {
       updatedAt: '2026-07-14',
     },
     {
-      name: 'Sorano',
-      domain: 'sorano.space',
-      stage: 'Shipping',
-      status: 'live',
-      href: 'https://sorano.space',
-      updatedAt: '2026-06-20',
-    },
-    {
       name: 'Kiroka',
       domain: 'kiroka.xyz',
       stage: 'Daily drip',
